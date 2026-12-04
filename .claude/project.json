@@ -1,0 +1,17 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "7c276a53536a403984c619701747ed17.nb8w36AEQ6JQMzZT",
+    "ANTHROPIC_BASE_URL": "https://open.bigmodel.cn/api/anthropic",
+    "ANTHROPIC_DEFAULT_MODEL": "glm-4.5-air"
+  },
+  "features": {
+    "chat": true,
+    "explain": true,
+    "fix": true,
+    "refactor": true
+  },
+  "settings": {
+    "showWelcome": true,
+    "enableCodeActions": true
+  }
+}
